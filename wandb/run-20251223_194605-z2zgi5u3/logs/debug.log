@@ -1,0 +1,32 @@
+2025-12-23 19:46:05,180 INFO    Thread-4 (_run_job):15760 [wandb_setup.py:_flush():80] Current SDK version is 0.23.1
+2025-12-23 19:46:05,180 INFO    Thread-4 (_run_job):15760 [wandb_setup.py:_flush():80] Configure stats pid to 15760
+2025-12-23 19:46:05,180 INFO    Thread-4 (_run_job):15760 [wandb_setup.py:_flush():80] Loading settings from C:\Users\sugar\.config\wandb\settings
+2025-12-23 19:46:05,180 INFO    Thread-4 (_run_job):15760 [wandb_setup.py:_flush():80] Loading settings from c:\Online Courses\NYP\AppliedDL\assignment\wandb\settings
+2025-12-23 19:46:05,180 INFO    Thread-4 (_run_job):15760 [wandb_setup.py:_flush():80] Loading settings from environment variables
+2025-12-23 19:46:05,180 INFO    Thread-4 (_run_job):15760 [wandb_init.py:setup_run_log_directory():714] Logging user logs to c:\Online Courses\NYP\AppliedDL\assignment\wandb\run-20251223_194605-z2zgi5u3\logs\debug.log
+2025-12-23 19:46:05,180 INFO    Thread-4 (_run_job):15760 [wandb_init.py:setup_run_log_directory():715] Logging internal logs to c:\Online Courses\NYP\AppliedDL\assignment\wandb\run-20251223_194605-z2zgi5u3\logs\debug-internal.log
+2025-12-23 19:46:05,180 INFO    Thread-4 (_run_job):15760 [wandb_init.py:monkeypatch_ipython():633] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x000002705BA8EA90>
+2025-12-23 19:46:05,180 INFO    Thread-4 (_run_job):15760 [wandb_init.py:init():841] calling init triggers
+2025-12-23 19:46:05,180 INFO    Thread-4 (_run_job):15760 [wandb_init.py:init():846] wandb.init called with sweep_config: {'batch': 16, 'freeze': 0, 'lr0': 0.005, 'mosaic': 0.3}
+config: {'_wandb': {}}
+2025-12-23 19:46:05,180 INFO    Thread-4 (_run_job):15760 [wandb_init.py:init():889] starting backend
+2025-12-23 19:46:08,221 INFO    Thread-4 (_run_job):15760 [wandb_init.py:init():892] sending inform_init request
+2025-12-23 19:46:08,248 INFO    Thread-4 (_run_job):15760 [wandb_init.py:init():900] backend started and connected
+2025-12-23 19:46:08,249 INFO    Thread-4 (_run_job):15760 [wandb_run.py:_config_callback():1396] config_cb None None {'batch': 16, 'freeze': 0, 'lr0': 0.005, 'mosaic': 0.3}
+2025-12-23 19:46:08,250 INFO    Thread-4 (_run_job):15760 [wandb_run.py:_label_probe_notebook():1334] probe notebook
+2025-12-23 19:46:08,263 INFO    Thread-4 (_run_job):15760 [wandb_init.py:init():970] updated telemetry
+2025-12-23 19:46:08,427 INFO    Thread-4 (_run_job):15760 [wandb_init.py:init():994] communicating run to backend with 90.0 second timeout
+2025-12-23 19:46:09,005 INFO    Thread-4 (_run_job):15760 [wandb_init.py:init():1041] starting run threads in backend
+2025-12-23 19:46:09,386 INFO    Thread-4 (_run_job):15760 [wandb_run.py:_console_start():2521] atexit reg
+2025-12-23 19:46:09,387 INFO    Thread-4 (_run_job):15760 [wandb_run.py:_redirect():2369] redirect: wrap_raw
+2025-12-23 19:46:09,387 INFO    Thread-4 (_run_job):15760 [wandb_run.py:_redirect():2438] Wrapping output streams.
+2025-12-23 19:46:09,387 INFO    Thread-4 (_run_job):15760 [wandb_run.py:_redirect():2461] Redirects installed.
+2025-12-23 19:46:09,388 INFO    Thread-4 (_run_job):15760 [wandb_init.py:init():1081] run started, returning control to user process
+2025-12-23 19:46:37,724 INFO    Thread-4 (_run_job):15760 [wandb_run.py:_finish():2287] finishing run crqc-nyp/dwarf-or-syrian/z2zgi5u3
+2025-12-23 19:46:38,213 INFO    Thread-4 (_run_job):15760 [jupyter.py:save_history():435] not saving jupyter history
+2025-12-23 19:46:38,213 INFO    Thread-4 (_run_job):15760 [jupyter.py:save_ipynb():359] not saving jupyter notebook
+2025-12-23 19:46:38,213 INFO    Thread-4 (_run_job):15760 [wandb_init.py:_jupyter_teardown():618] cleaning up jupyter logic
+2025-12-23 19:46:38,213 INFO    Thread-4 (_run_job):15760 [wandb_run.py:_atexit_cleanup():2486] got exitcode: 1
+2025-12-23 19:46:38,215 INFO    Thread-4 (_run_job):15760 [wandb_run.py:_restore():2468] restore
+2025-12-23 19:46:38,215 INFO    Thread-4 (_run_job):15760 [wandb_run.py:_restore():2474] restore done
+2025-12-23 19:46:40,238 INFO    Thread-4 (_run_job):15760 [wandb_run.py:_footer_sync_info():3862] logging synced files

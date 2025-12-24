@@ -1,0 +1,36 @@
+{"time":"2025-12-21T09:18:57.9437381+08:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-21T09:18:58.3730168+08:00","level":"INFO","msg":"stream: created new stream","id":"iv9zbygq"}
+{"time":"2025-12-21T09:18:58.3730168+08:00","level":"INFO","msg":"handler: started","stream_id":"iv9zbygq"}
+{"time":"2025-12-21T09:18:58.3741755+08:00","level":"INFO","msg":"stream: started","id":"iv9zbygq"}
+{"time":"2025-12-21T09:18:58.3741755+08:00","level":"INFO","msg":"writer: started","stream_id":"iv9zbygq"}
+{"time":"2025-12-21T09:18:58.3741755+08:00","level":"INFO","msg":"sender: started","stream_id":"iv9zbygq"}
+{"time":"2025-12-21T09:20:20.7667905+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":10,"current":11}
+{"time":"2025-12-21T09:20:20.7992215+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":10,"current":11}
+{"time":"2025-12-21T09:20:20.8492955+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":10,"current":11}
+{"time":"2025-12-21T09:20:20.8852117+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":10,"current":11}
+{"time":"2025-12-21T09:20:20.9177474+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":10,"current":11}
+{"time":"2025-12-21T09:20:20.9553723+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":10,"current":11}
+{"time":"2025-12-21T09:20:21.0075588+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":10,"current":11}
+{"time":"2025-12-21T09:20:21.0353519+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":10,"current":11}
+{"time":"2025-12-21T09:20:21.0913544+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":10,"current":11}
+{"time":"2025-12-21T09:20:21.1175468+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":10,"current":11}
+{"time":"2025-12-21T09:20:21.1668272+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":10,"current":11}
+{"time":"2025-12-21T09:20:21.2081286+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":10,"current":11}
+{"time":"2025-12-21T09:20:21.2081286+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":10,"current":11}
+{"time":"2025-12-21T09:20:22.2049218+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":10,"current":11}
+{"time":"2025-12-21T09:20:25.158468+08:00","level":"ERROR","msg":"HTTP error","status":400,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-12-21T09:20:25.1633748+08:00","level":"ERROR","msg":"sender: failed to log artifact: ArtifactSaver.createArtifact: returned error 400: {\"data\":{\"createArtifact\":null},\"errors\":[{\"message\":\"Invalid Client ID digest\",\"path\":[\"createArtifact\"]}]}","artifactID":""}
+{"time":"2025-12-21T09:20:25.4672352+08:00","level":"ERROR","msg":"HTTP error","status":400,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-12-21T09:20:25.4672352+08:00","level":"ERROR","msg":"sender: failed to log artifact: ArtifactSaver.createArtifact: returned error 400: {\"data\":{\"createArtifact\":null},\"errors\":[{\"message\":\"Invalid Client ID digest\",\"path\":[\"createArtifact\"]}]}","artifactID":""}
+{"time":"2025-12-21T09:20:25.7509772+08:00","level":"ERROR","msg":"HTTP error","status":400,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-12-21T09:20:25.7600847+08:00","level":"ERROR","msg":"sender: failed to log artifact: ArtifactSaver.createArtifact: returned error 400: {\"data\":{\"createArtifact\":null},\"errors\":[{\"message\":\"Invalid Client ID digest\",\"path\":[\"createArtifact\"]}]}","artifactID":""}
+{"time":"2025-12-21T09:20:26.0204722+08:00","level":"ERROR","msg":"HTTP error","status":400,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-12-21T09:20:26.0209748+08:00","level":"ERROR","msg":"sender: failed to log artifact: ArtifactSaver.createArtifact: returned error 400: {\"data\":{\"createArtifact\":null},\"errors\":[{\"message\":\"Invalid Client ID digest\",\"path\":[\"createArtifact\"]}]}","artifactID":""}
+{"time":"2025-12-21T09:20:26.298403+08:00","level":"ERROR","msg":"HTTP error","status":400,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-12-21T09:20:26.3140698+08:00","level":"ERROR","msg":"sender: failed to log artifact: ArtifactSaver.createArtifact: returned error 400: {\"data\":{\"createArtifact\":null},\"errors\":[{\"message\":\"Invalid Client ID digest\",\"path\":[\"createArtifact\"]}]}","artifactID":""}
+{"time":"2025-12-21T09:20:27.2246375+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-21T09:20:27.5659812+08:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-21T09:20:27.5864834+08:00","level":"INFO","msg":"stream: closing","id":"iv9zbygq"}
+{"time":"2025-12-21T09:20:27.5869874+08:00","level":"INFO","msg":"handler: closed","stream_id":"iv9zbygq"}
+{"time":"2025-12-21T09:20:27.5882047+08:00","level":"INFO","msg":"sender: closed","stream_id":"iv9zbygq"}
+{"time":"2025-12-21T09:20:27.5882047+08:00","level":"INFO","msg":"stream: closed","id":"iv9zbygq"}

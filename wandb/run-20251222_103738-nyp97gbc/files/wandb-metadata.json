@@ -1,0 +1,39 @@
+{
+  "os":  "Windows-10-10.0.26200-SP0",
+  "python":  "CPython 3.11.9",
+  "startedAt":  "2025-12-22T02:37:38.507739Z",
+  "program":  "c:\\Online Courses\\NYP\\AppliedDL\\assignment\\train_model.ipynb",
+  "codePath":  "c:\\Online Courses\\NYP\\AppliedDL\\assignment\\train_model.ipynb",
+  "codePathLocal":  "train_model.ipynb",
+  "git":  {
+    "remote":  "https://github.com/cheriechia/obsidian-notes.git"
+  },
+  "email":  "chiaruiqi@yahoo.com.sg",
+  "root":  "c:\\Online Courses\\NYP\\AppliedDL\\assignment",
+  "host":  "CC",
+  "executable":  "c:\\Users\\sugar\\.conda\\envs\\nyptest\\python.exe",
+  "cpu_count":  14,
+  "cpu_count_logical":  20,
+  "gpu":  "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "1021821579264",
+      "used":  "949291597824"
+    }
+  },
+  "memory":  {
+    "total":  "25480257536"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "memoryTotal":  "8585740288",
+      "cudaCores":  3072,
+      "architecture":  "Ada",
+      "uuid":  "GPU-045b9d4f-2303-85e9-6259-8cacf941a98d"
+    }
+  ],
+  "cudaVersion":  "12.6",
+  "writerId":  "x4vg4g2fyolnawtbat5t1lde64n64455"
+}

@@ -1,0 +1,12 @@
+{"time":"2025-12-23T20:45:38.8743455+08:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-23T20:45:39.6381711+08:00","level":"INFO","msg":"stream: created new stream","id":"kfo2zetg"}
+{"time":"2025-12-23T20:45:39.6387758+08:00","level":"INFO","msg":"handler: started","stream_id":"kfo2zetg"}
+{"time":"2025-12-23T20:45:39.6419605+08:00","level":"INFO","msg":"stream: started","id":"kfo2zetg"}
+{"time":"2025-12-23T20:45:39.6426481+08:00","level":"INFO","msg":"writer: started","stream_id":"kfo2zetg"}
+{"time":"2025-12-23T20:45:39.6426481+08:00","level":"INFO","msg":"sender: started","stream_id":"kfo2zetg"}
+{"time":"2025-12-23T20:47:05.7140042+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-23T20:47:06.0330815+08:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-23T20:47:06.0611662+08:00","level":"INFO","msg":"stream: closing","id":"kfo2zetg"}
+{"time":"2025-12-23T20:47:06.0621906+08:00","level":"INFO","msg":"handler: closed","stream_id":"kfo2zetg"}
+{"time":"2025-12-23T20:47:06.0646144+08:00","level":"INFO","msg":"sender: closed","stream_id":"kfo2zetg"}
+{"time":"2025-12-23T20:47:06.0646144+08:00","level":"INFO","msg":"stream: closed","id":"kfo2zetg"}

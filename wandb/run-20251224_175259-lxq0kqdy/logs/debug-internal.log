@@ -1,0 +1,32 @@
+{"time":"2025-12-24T17:53:02.1321655+08:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-24T17:53:02.524504+08:00","level":"INFO","msg":"stream: created new stream","id":"lxq0kqdy"}
+{"time":"2025-12-24T17:53:02.5250177+08:00","level":"INFO","msg":"handler: started","stream_id":"lxq0kqdy"}
+{"time":"2025-12-24T17:53:02.5266029+08:00","level":"INFO","msg":"stream: started","id":"lxq0kqdy"}
+{"time":"2025-12-24T17:53:02.5266029+08:00","level":"INFO","msg":"sender: started","stream_id":"lxq0kqdy"}
+{"time":"2025-12-24T17:53:02.5266029+08:00","level":"INFO","msg":"writer: started","stream_id":"lxq0kqdy"}
+{"time":"2025-12-24T18:11:36.7573854+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":100,"current":101}
+{"time":"2025-12-24T18:11:36.8885824+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":100,"current":101}
+{"time":"2025-12-24T18:11:37.0356718+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":100,"current":101}
+{"time":"2025-12-24T18:11:37.1714381+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":100,"current":101}
+{"time":"2025-12-24T18:11:37.3354636+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":100,"current":101}
+{"time":"2025-12-24T18:11:37.4691089+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":100,"current":101}
+{"time":"2025-12-24T18:11:37.7007689+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":100,"current":101}
+{"time":"2025-12-24T18:11:37.9447478+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":100,"current":101}
+{"time":"2025-12-24T18:11:37.945462+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":100,"current":101}
+{"time":"2025-12-24T18:11:42.803849+08:00","level":"WARN","msg":"handler: ignoring partial history record","step":100,"current":101}
+{"time":"2025-12-24T18:11:48.8121888+08:00","level":"ERROR","msg":"HTTP error","status":400,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-12-24T18:11:48.8318371+08:00","level":"ERROR","msg":"sender: failed to log artifact: ArtifactSaver.createArtifact: returned error 400: {\"data\":{\"createArtifact\":null},\"errors\":[{\"message\":\"Invalid Client ID digest\",\"path\":[\"createArtifact\"]}]}","artifactID":""}
+{"time":"2025-12-24T18:11:49.1365054+08:00","level":"ERROR","msg":"HTTP error","status":400,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-12-24T18:11:49.1371001+08:00","level":"ERROR","msg":"sender: failed to log artifact: ArtifactSaver.createArtifact: returned error 400: {\"data\":{\"createArtifact\":null},\"errors\":[{\"message\":\"Invalid Client ID digest\",\"path\":[\"createArtifact\"]}]}","artifactID":""}
+{"time":"2025-12-24T18:11:49.5097111+08:00","level":"ERROR","msg":"HTTP error","status":400,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-12-24T18:11:49.5107994+08:00","level":"ERROR","msg":"sender: failed to log artifact: ArtifactSaver.createArtifact: returned error 400: {\"data\":{\"createArtifact\":null},\"errors\":[{\"message\":\"Invalid Client ID digest\",\"path\":[\"createArtifact\"]}]}","artifactID":""}
+{"time":"2025-12-24T18:11:49.8777856+08:00","level":"ERROR","msg":"HTTP error","status":400,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-12-24T18:11:49.8789639+08:00","level":"ERROR","msg":"sender: failed to log artifact: ArtifactSaver.createArtifact: returned error 400: {\"data\":{\"createArtifact\":null},\"errors\":[{\"message\":\"Invalid Client ID digest\",\"path\":[\"createArtifact\"]}]}","artifactID":""}
+{"time":"2025-12-24T18:11:50.2581032+08:00","level":"ERROR","msg":"HTTP error","status":400,"method":"POST","url":"https://api.wandb.ai/graphql"}
+{"time":"2025-12-24T18:11:50.2591848+08:00","level":"ERROR","msg":"sender: failed to log artifact: ArtifactSaver.createArtifact: returned error 400: {\"data\":{\"createArtifact\":null},\"errors\":[{\"message\":\"Invalid Client ID digest\",\"path\":[\"createArtifact\"]}]}","artifactID":""}
+{"time":"2025-12-24T18:11:52.3890836+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-24T18:11:52.7095062+08:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-24T18:11:52.7571602+08:00","level":"INFO","msg":"stream: closing","id":"lxq0kqdy"}
+{"time":"2025-12-24T18:11:52.7577448+08:00","level":"INFO","msg":"handler: closed","stream_id":"lxq0kqdy"}
+{"time":"2025-12-24T18:11:52.7597878+08:00","level":"INFO","msg":"sender: closed","stream_id":"lxq0kqdy"}
+{"time":"2025-12-24T18:11:52.7597878+08:00","level":"INFO","msg":"stream: closed","id":"lxq0kqdy"}

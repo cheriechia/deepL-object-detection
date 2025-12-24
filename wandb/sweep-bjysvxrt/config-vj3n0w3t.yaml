@@ -1,0 +1,10 @@
+wandb_version: 1
+
+batch:
+  value: 16
+freeze:
+  value: 0
+lr0:
+  value: 0.005
+mosaic:
+  value: 0.3

@@ -1,0 +1,12 @@
+{"time":"2025-12-23T20:40:16.6455587+08:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2025-12-23T20:40:17.3356515+08:00","level":"INFO","msg":"stream: created new stream","id":"hwby644u"}
+{"time":"2025-12-23T20:40:17.337249+08:00","level":"INFO","msg":"handler: started","stream_id":"hwby644u"}
+{"time":"2025-12-23T20:40:17.3589835+08:00","level":"INFO","msg":"stream: started","id":"hwby644u"}
+{"time":"2025-12-23T20:40:17.3599841+08:00","level":"INFO","msg":"writer: started","stream_id":"hwby644u"}
+{"time":"2025-12-23T20:40:17.3599841+08:00","level":"INFO","msg":"sender: started","stream_id":"hwby644u"}
+{"time":"2025-12-23T20:45:31.8241729+08:00","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-12-23T20:45:32.1391707+08:00","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2025-12-23T20:45:32.211329+08:00","level":"INFO","msg":"stream: closing","id":"hwby644u"}
+{"time":"2025-12-23T20:45:32.2128096+08:00","level":"INFO","msg":"handler: closed","stream_id":"hwby644u"}
+{"time":"2025-12-23T20:45:32.2176357+08:00","level":"INFO","msg":"sender: closed","stream_id":"hwby644u"}
+{"time":"2025-12-23T20:45:32.2176357+08:00","level":"INFO","msg":"stream: closed","id":"hwby644u"}

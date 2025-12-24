@@ -1,0 +1,41 @@
+2025-12-24 17:43:34,917 INFO    MainThread:39840 [wandb_setup.py:_flush():80] Current SDK version is 0.23.1
+2025-12-24 17:43:34,917 INFO    MainThread:39840 [wandb_setup.py:_flush():80] Configure stats pid to 39840
+2025-12-24 17:43:34,917 INFO    MainThread:39840 [wandb_setup.py:_flush():80] Loading settings from C:\Users\sugar\.config\wandb\settings
+2025-12-24 17:43:34,917 INFO    MainThread:39840 [wandb_setup.py:_flush():80] Loading settings from c:\Online Courses\NYP\AppliedDL\assignment\wandb\settings
+2025-12-24 17:43:34,917 INFO    MainThread:39840 [wandb_setup.py:_flush():80] Loading settings from environment variables
+2025-12-24 17:43:34,917 INFO    MainThread:39840 [wandb_init.py:setup_run_log_directory():714] Logging user logs to c:\Online Courses\NYP\AppliedDL\assignment\wandb\run-20251224_174334-d6bmmki9\logs\debug.log
+2025-12-24 17:43:34,918 INFO    MainThread:39840 [wandb_init.py:setup_run_log_directory():715] Logging internal logs to c:\Online Courses\NYP\AppliedDL\assignment\wandb\run-20251224_174334-d6bmmki9\logs\debug-internal.log
+2025-12-24 17:43:34,918 INFO    MainThread:39840 [wandb_init.py:monkeypatch_ipython():633] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x00000255B1DECCD0>
+2025-12-24 17:43:34,918 INFO    MainThread:39840 [wandb_init.py:init():841] calling init triggers
+2025-12-24 17:43:34,918 INFO    MainThread:39840 [wandb_init.py:init():846] wandb.init called with sweep_config: {}
+config: {'task': 'detect', 'mode': 'train', 'model': 'yolo11s.pt', 'data': 'data_1223/data.yaml', 'epochs': 100, 'time': None, 'patience': 100, 'batch': 32, 'imgsz': 640, 'save': True, 'save_period': 1, 'cache': False, 'device': '0', 'workers': 8, 'project': 'dwarf-or-syrian', 'name': 'test-run-4-base2', 'exist_ok': False, 'pretrained': True, 'optimizer': 'auto', 'verbose': True, 'seed': 0, 'deterministic': True, 'single_cls': False, 'rect': False, 'cos_lr': False, 'close_mosaic': 10, 'resume': False, 'amp': True, 'fraction': 1.0, 'profile': False, 'freeze': 0, 'multi_scale': False, 'compile': False, 'overlap_mask': True, 'mask_ratio': 4, 'dropout': 0.0, 'val': True, 'split': 'val', 'save_json': False, 'conf': None, 'iou': 0.7, 'max_det': 300, 'half': False, 'dnn': False, 'plots': True, 'source': None, 'vid_stride': 1, 'stream_buffer': False, 'visualize': False, 'augment': False, 'agnostic_nms': False, 'classes': None, 'retina_masks': False, 'embed': None, 'show': False, 'save_frames': False, 'save_txt': False, 'save_conf': False, 'save_crop': False, 'show_labels': True, 'show_conf': True, 'show_boxes': True, 'line_width': None, 'format': 'torchscript', 'keras': False, 'optimize': False, 'int8': False, 'dynamic': False, 'simplify': True, 'opset': None, 'workspace': None, 'nms': False, 'lr0': 0.01, 'lrf': 0.01, 'momentum': 0.937, 'weight_decay': 0.0005, 'warmup_epochs': 3.0, 'warmup_momentum': 0.8, 'warmup_bias_lr': 0.1, 'box': 7.5, 'cls': 0.5, 'dfl': 1.5, 'pose': 12.0, 'kobj': 1.0, 'nbs': 64, 'hsv_h': 0.015, 'hsv_s': 0.7, 'hsv_v': 0.25, 'degrees': 10.0, 'translate': 0.1, 'scale': 0.25, 'shear': 0.0, 'perspective': 0, 'flipud': 0.0, 'fliplr': 0.5, 'bgr': 0.0, 'mosaic': 0.5, 'mixup': 0.0, 'cutmix': 0.0, 'copy_paste': 0.0, 'copy_paste_mode': 'flip', 'auto_augment': 'randaugment', 'erasing': 0.4, 'cfg': None, 'tracker': 'botsort.yaml', 'save_dir': 'C:\\Online Courses\\NYP\\AppliedDL\\assignment\\dwarf-or-syrian\\test-run-4-base2', '_wandb': {}}
+2025-12-24 17:43:34,918 INFO    MainThread:39840 [wandb_init.py:init():889] starting backend
+2025-12-24 17:43:37,372 INFO    MainThread:39840 [wandb_init.py:init():892] sending inform_init request
+2025-12-24 17:43:37,433 INFO    MainThread:39840 [wandb_init.py:init():900] backend started and connected
+2025-12-24 17:43:37,435 INFO    MainThread:39840 [wandb_run.py:_label_probe_notebook():1334] probe notebook
+2025-12-24 17:43:37,446 INFO    MainThread:39840 [wandb_init.py:init():970] updated telemetry
+2025-12-24 17:43:37,655 INFO    MainThread:39840 [wandb_init.py:init():994] communicating run to backend with 90.0 second timeout
+2025-12-24 17:43:38,251 INFO    MainThread:39840 [wandb_init.py:init():1041] starting run threads in backend
+2025-12-24 17:43:43,900 INFO    MainThread:39840 [wandb_run.py:_console_start():2521] atexit reg
+2025-12-24 17:43:43,900 INFO    MainThread:39840 [wandb_run.py:_redirect():2369] redirect: wrap_raw
+2025-12-24 17:43:43,900 INFO    MainThread:39840 [wandb_run.py:_redirect():2438] Wrapping output streams.
+2025-12-24 17:43:43,901 INFO    MainThread:39840 [wandb_run.py:_redirect():2461] Redirects installed.
+2025-12-24 17:43:43,904 INFO    MainThread:39840 [wandb_init.py:init():1081] run started, returning control to user process
+2025-12-24 17:46:30,611 ERROR   wandb-AsyncioManager-main:39840 [service_client.py:_forward_responses():77] Error reading server response.
+Traceback (most recent call last):
+  File "c:\Users\sugar\.conda\envs\nyptest\Lib\site-packages\wandb\sdk\lib\service\service_client.py", line 73, in _forward_responses
+    while response := await self._read_server_response():
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\sugar\.conda\envs\nyptest\Lib\site-packages\wandb\sdk\lib\service\service_client.py", line 87, in _read_server_response
+    header = await self._reader.readexactly(_HEADER_BYTE_INT_LEN)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\sugar\.conda\envs\nyptest\Lib\asyncio\streams.py", line 750, in readexactly
+    await self._wait_for_data('readexactly')
+  File "c:\Users\sugar\.conda\envs\nyptest\Lib\asyncio\streams.py", line 543, in _wait_for_data
+    await self._waiter
+  File "c:\Users\sugar\.conda\envs\nyptest\Lib\asyncio\selector_events.py", line 999, in _read_ready__data_received
+    data = self._sock.recv(self.max_size)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2025-12-24 17:46:30,696 INFO    wandb-AsyncioManager-main:39840 [mailbox.py:close():137] Closing mailbox, abandoning 1 handles.
+2025-12-24 17:46:36,190 INFO    MainThread:39840 [wandb_init.py:_post_run_cell_hook():603] [no run ID] resuming backend

@@ -1,0 +1,27 @@
+2025-12-24 11:11:12,600 INFO    Thread-24 (_run_job):34976 [wandb_setup.py:_flush():80] Current SDK version is 0.23.1
+2025-12-24 11:11:12,600 INFO    Thread-24 (_run_job):34976 [wandb_setup.py:_flush():80] Configure stats pid to 34976
+2025-12-24 11:11:12,600 INFO    Thread-24 (_run_job):34976 [wandb_setup.py:_flush():80] Loading settings from C:\Users\sugar\.config\wandb\settings
+2025-12-24 11:11:12,600 INFO    Thread-24 (_run_job):34976 [wandb_setup.py:_flush():80] Loading settings from C:\Online Courses\NYP\AppliedDL\assignment\wandb\settings
+2025-12-24 11:11:12,600 INFO    Thread-24 (_run_job):34976 [wandb_setup.py:_flush():80] Loading settings from environment variables
+2025-12-24 11:11:12,600 INFO    Thread-24 (_run_job):34976 [wandb_init.py:setup_run_log_directory():714] Logging user logs to C:\Online Courses\NYP\AppliedDL\assignment\wandb\run-20251224_111112-8f4zq9ib\logs\debug.log
+2025-12-24 11:11:12,600 INFO    Thread-24 (_run_job):34976 [wandb_init.py:setup_run_log_directory():715] Logging internal logs to C:\Online Courses\NYP\AppliedDL\assignment\wandb\run-20251224_111112-8f4zq9ib\logs\debug-internal.log
+2025-12-24 11:11:12,600 INFO    Thread-24 (_run_job):34976 [wandb_init.py:init():841] calling init triggers
+2025-12-24 11:11:12,600 INFO    Thread-24 (_run_job):34976 [wandb_init.py:init():846] wandb.init called with sweep_config: {'batch': 16, 'freeze': 10, 'lr0': 0.005, 'mosaic': 0}
+config: {'_wandb': {}}
+2025-12-24 11:11:12,600 INFO    Thread-24 (_run_job):34976 [wandb_init.py:init():889] starting backend
+2025-12-24 11:11:14,855 INFO    Thread-24 (_run_job):34976 [wandb_init.py:init():892] sending inform_init request
+2025-12-24 11:11:14,857 INFO    Thread-24 (_run_job):34976 [wandb_init.py:init():900] backend started and connected
+2025-12-24 11:11:14,857 INFO    Thread-24 (_run_job):34976 [wandb_run.py:_config_callback():1396] config_cb None None {'batch': 16, 'freeze': 10, 'lr0': 0.005, 'mosaic': 0}
+2025-12-24 11:11:14,858 INFO    Thread-24 (_run_job):34976 [wandb_init.py:init():970] updated telemetry
+2025-12-24 11:11:14,893 INFO    Thread-24 (_run_job):34976 [wandb_init.py:init():994] communicating run to backend with 90.0 second timeout
+2025-12-24 11:11:15,640 INFO    Thread-24 (_run_job):34976 [wandb_init.py:init():1041] starting run threads in backend
+2025-12-24 11:11:15,980 INFO    Thread-24 (_run_job):34976 [wandb_run.py:_console_start():2521] atexit reg
+2025-12-24 11:11:15,980 INFO    Thread-24 (_run_job):34976 [wandb_run.py:_redirect():2369] redirect: wrap_raw
+2025-12-24 11:11:15,980 INFO    Thread-24 (_run_job):34976 [wandb_run.py:_redirect():2438] Wrapping output streams.
+2025-12-24 11:11:15,980 INFO    Thread-24 (_run_job):34976 [wandb_run.py:_redirect():2461] Redirects installed.
+2025-12-24 11:11:15,981 INFO    Thread-24 (_run_job):34976 [wandb_init.py:init():1081] run started, returning control to user process
+2025-12-24 11:12:16,418 INFO    Thread-24 (_run_job):34976 [wandb_run.py:_finish():2287] finishing run crqc-nyp/dwarf-or-syrian/8f4zq9ib
+2025-12-24 11:12:16,419 INFO    Thread-24 (_run_job):34976 [wandb_run.py:_atexit_cleanup():2486] got exitcode: 1
+2025-12-24 11:12:16,419 INFO    Thread-24 (_run_job):34976 [wandb_run.py:_restore():2468] restore
+2025-12-24 11:12:16,419 INFO    Thread-24 (_run_job):34976 [wandb_run.py:_restore():2474] restore done
+2025-12-24 11:12:18,105 INFO    Thread-24 (_run_job):34976 [wandb_run.py:_footer_sync_info():3862] logging synced files

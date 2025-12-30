@@ -1,0 +1,59 @@
+/* Fix the video input container size */
+#input_img,
+#input_vid,
+#output_img,
+#output_vid {
+    height: 480px;
+    margin: 0 auto; /*center the column*/
+}
+/* Gradio video wrapper */
+#input_vid .gr-video,
+#output_vid .gr-video {
+    width: 100%;
+    height: 100%;
+}
+/* Center the video inside */
+#input_img .wrap,
+#input_vid .wrap,
+#output_img .wrap,
+#output_vid .wrap {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding:0 !important;
+}
+/* Force video size */
+#input_img img,
+#input_vid video,
+#output_img img,
+#output_vid video {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain;
+}
+/* Image Samples */
+#image-samples {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 8px;
+    overflow-x: auto; 
+}
+
+/* Video Samples */
+#video-samples {
+    display: flex;
+    flex-wrap: nowrap;   /* keep thumbnails in one row */
+    gap: 8px;            /* space between thumbnails */
+    overflow-x: auto;    /* horizontal scroll */
+    padding-bottom: 4px;
+}
+
+/* Sliders */
+#sliders {
+    flex: 1;
+}
+#sliders .gr-slider {
+    margin-bottom: 18px;
+}

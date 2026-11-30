@@ -30,5 +30,7 @@ The command prints the folder containing the annotated video. To try a still ima
 
 ## Dependencies by component
 
+To install dependencies for both the training sweep and the Gradio app, run `python -m pip install -r requirements.txt`.
+
 - The training sweep expects an NVIDIA GPU, a CUDA-enabled PyTorch build, and a Weights & Biases account. Supply the training dataset at `data_1223/data.yaml`.
 - The Gradio app expects `HF_TOKEN` to download the model. It also loads the image and video samples from the hosted app's `examples/` folder.

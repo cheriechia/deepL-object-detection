@@ -1,0 +1,8 @@
+gradio==6.2.0
+huggingface-hub
+opencv-python
+openvino
+Pillow
+torch
+ultralytics
+wandb

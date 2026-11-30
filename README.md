@@ -2,6 +2,10 @@
 
 This project detects dwarf and Syrian hamsters in video frames and still images. YOLO11s draws a box around each detected hamster and predicts its type.
 
+![Example detections of a Syrian hamster and a dwarf hamster](best%20results/results0.jpg)
+
+The scores show model confidence for this example.
+
 ## Model and evaluation
 
 The model was trained on labeled images and exported to OpenVINO for CPU inference. INT8 quantization uses 8-bit numbers for parts of the model.
@@ -26,6 +30,7 @@ The command prints the folder containing the annotated video. To try a still ima
 ## Project files
 
 - [Training notebook](train_model.ipynb) and [experiment script](sweep.py)
+- [Exported model and class labels](best%20results/best_int8_openvino_model_new_4)
 - [Gradio app source](huggingface/app.py)
 
 ## Dependencies by component

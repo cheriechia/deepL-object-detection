@@ -9,3 +9,14 @@ nyptest/.git
 nyptest/Ultralytics
 nyptest/.gitignore
 nyptest/.gitattributes
+
+# Local datasets and experiment outputs
+/data_1223/
+/data_1229/
+/data_1223.zip
+/data_1229.zip
+/wandb/
+/colab_downloads/
+/best_int8_openvino_model_[1-6]/
+/best_int8_openvino_model_new_[4-8]/
+/best_int8_openvino_model_old/

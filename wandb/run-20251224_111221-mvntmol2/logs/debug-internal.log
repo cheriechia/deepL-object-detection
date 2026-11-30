@@ -1,8 +1,0 @@
-{"time":"2025-12-24T11:12:23.4317709+08:00","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
-{"time":"2025-12-24T11:12:23.785899+08:00","level":"INFO","msg":"stream: created new stream","id":"mvntmol2"}
-{"time":"2025-12-24T11:12:23.785899+08:00","level":"INFO","msg":"handler: started","stream_id":"mvntmol2"}
-{"time":"2025-12-24T11:12:23.7907747+08:00","level":"INFO","msg":"stream: started","id":"mvntmol2"}
-{"time":"2025-12-24T11:12:23.7907747+08:00","level":"INFO","msg":"writer: started","stream_id":"mvntmol2"}
-{"time":"2025-12-24T11:12:23.7907747+08:00","level":"INFO","msg":"sender: started","stream_id":"mvntmol2"}
-{"time":"2025-12-24T11:16:09.8342018+08:00","level":"ERROR","msg":"HTTP error","status":404,"method":"POST","url":"https://api.wandb.ai/files/crqc-nyp/dwarf-or-syrian/mvntmol2/file_stream"}
-{"time":"2025-12-24T11:16:09.8347568+08:00","level":"ERROR+4","msg":"filestream: fatal error: filestream: failed to upload: 404 Not Found path=files/crqc-nyp/dwarf-or-syrian/mvntmol2/file_stream: {\"error\":\"run dwarf-or-syrian/mvntmol2 not found while streaming file\"}"}
